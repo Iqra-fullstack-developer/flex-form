@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.container{
+    /* border: 2px solid black; */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background: url("./images/bg.avif") no-repeat center/cover;
+    /* object-fit: contain; */
+}
+ marquee, legend{
+    color: aliceblue;
+ }
+legend{
+    margin: 0px 15px;
+    padding: 0px 15px;
+}
+.formaction{
+    width: 30%;
+    max-height: 100%;
+    border: 2px solid rgba(0,green,0,0.3);
+    box-shadow: 2px 2px 3px gray;
+    /* align-items: center; */
+    margin: 60px 25px;
+    padding: 25px 45px;
+    border-radius: 15px;
+    /* opacity: 0.5; */
+    backdrop-filter: blur(20px);
+    transition: ease-in (2sec);
+    /* transition: 0.3s; */
+}
+.formaction:hover {
+    transform: scale(1.0);
+    width: 600px;
+/* 
+    opacity: 1;
+    transform: rotate(-45deg) translateY(80%); */
+}
+label{
+    color: azure;
+}
+.input{
+    margin: 10px 0px;
+    width: 100%;
+    padding: 10px 10px;
+    border-radius: 10px;
+    border: 2px solid green;
+    /* transition: ease-in-out (2sec); */
+    transition: 0.3s;
+}
+.input:hover{
+    transform: scale(0.9);
+     /* transform: rotate(3deg); */
+}
+button{
+    width: 60%;
+    text-align: center;
+    background-color: #0e8f7e;
+    color: black;
+    border: 2px solid gray;
+    padding: 10px 10px;
+    border-radius: 10px;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 0px 75px;
+    transition: 0.3s;
+    border: 2px solid #0e8f7e;
+}
+button:hover{
+    background-color:black;
+    color: azure;
+    flex-shrink: calc(2sec);
+    border: 2px solid azure;
+} 
